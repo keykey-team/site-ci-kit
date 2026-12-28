@@ -17,7 +17,8 @@ export default {
   // Селектор — стабільний елемент контенту (картка товару, заголовок), а не
   // шапка: шапка є і на сторінці помилки.
   keyPages: {
-    home: { path: "/", readySelector: "main" },
+    // shouldScrollToBottom — гортати до низу й перевірити ще й на телефоні.
+    home: { path: "/", readySelector: "main", shouldScrollToBottom: true },
     // TODO: категорія з товарами, що завжди є в наявності.
     category: { path: "/catalog/all", readySelector: ".product-card" },
     // TODO: товар із сиду stage (slug з префіксом e2e-). На проді цього

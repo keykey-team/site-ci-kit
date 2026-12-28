@@ -29,3 +29,17 @@ export const ROBOTS_SITEMAP_DIRECTIVE_PATTERN = /^\s*Sitemap:/im;
 export const NOINDEX_PATTERN = /noindex/i;
 export const ROBOTS_META_SELECTOR = 'meta[name="robots"], meta[name="googlebot"]';
 export const ROBOTS_HEADER_NAME = "x-robots-tag";
+
+// Сторінка з shouldScrollToBottom гортається екран за екраном (08617): блоки,
+// що підвантажуються при наближенні (карусель, відгуки, карта), інакше не
+// запускаються і їхніх помилок не видно. 300 мс — щоб блок помітив, що він на
+// екрані, і почав завантаження.
+export const SCROLL_STEP_PAUSE_MS = 300;
+
+// Запобіжник: 60 екранів телефону — з великим запасом для головної. Більше —
+// сторінка росте без кінця, і це теж помилка.
+export const SCROLL_MAX_STEPS = 60;
+
+// Телефон для тих самих сторінок. Емуляція в Chromium, а не WebKit: на власному
+// раннері сайту WebKit не запускається.
+export const PHONE_DEVICE_NAME = "Pixel 7";
